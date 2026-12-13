@@ -49,7 +49,7 @@ Copy the plugin directory into KOReader's plugins directory:
 ```text
 koreader/
 └── plugins/
-    └── sysmonitor.koplugin/
+    └── kofetch.koplugin/
 ```
 
 Restart Koreader then go to menu -> file manager -> kofetch. 
